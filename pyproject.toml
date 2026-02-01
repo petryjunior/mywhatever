@@ -1,0 +1,4 @@
+[project]
+name = "mywhatever"
+version = "0.0.1"
+dependencies = ["openai", "calculator"]
